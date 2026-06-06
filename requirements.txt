@@ -1,0 +1,7 @@
+numpy>=2.0
+pandas>=2.0
+scikit-learn>=1.2
+
+# Optional libraries for stronger tree boosting models:
+# lightgbm>=4.0
+# xgboost>=2.0
